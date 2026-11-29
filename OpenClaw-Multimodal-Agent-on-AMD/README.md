@@ -71,3 +71,9 @@ Each sub-agent is a full OpenClaw agent with its own isolated workspace (`opencl
 - **Inference:** `llama.cpp` (HIP/ROCm backend), OpenAI-compatible API
 - **Model:** Qwen3.6-35B-A3B (Q6_K quantization, multimodal/vision-capable)
 - **Agent runtime:** [OpenClaw](https://github.com/openclaw) (gateway + TUI + multi-agent spawning)
+
+## Code review & auto-fix workshop code
+
+[`code-review-auto-fix/`](code-review-auto-fix/) holds the workshop's code-review pipeline: the seeded-bug target repo, the two-gate `verify.py`, and the launch scripts. It used to live in its own repo.
+
+I later rebuilt this idea as a standalone production system using LangGraph, Amazon Bedrock, a Docker sandbox, FastAPI and Next.js: **[agentic-code-review-agent](https://github.com/kevin-sodhi/agentic-code-review-agent)**.
